@@ -63,7 +63,7 @@ export const QUESTS: Quest[] = [
     status: "done",
     year: 2026,
     stack: ["Rails 7.1", "Sidekiq", "Turbo Streams", "MySQL 8", "ffmpeg", "LibreOffice"],
-    links: { demo: "https://k8s.axel-diaz.com" },
+    links: { demo: "https://converter.axel-diaz.com" },
     shot: {
       alt: {
         es: "Pantalla principal de Converter App para subir archivos y elegir el formato",
